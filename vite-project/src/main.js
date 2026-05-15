@@ -16,6 +16,7 @@ button.addEventListener("mousedown", () => {
 });
 
 document.addEventListener("keydown", (event) => {
+  event.preventDefault();
   let rightKey = keys[currentKeyIndex];
   if (event.key === rightKey) {
     currentKeyIndex = Math.floor(Math.random() * 10);
